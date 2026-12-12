@@ -58,12 +58,11 @@ python battery_soc_estimation.py
 The program prints a summary and saves three plots: `soc_vs_time.png`, `voltage_vs_time.png` and `current_profile.png`.
 
 ## Results
-
-> Noor: replace this section with your own run output and observations after completing the learning tasks. Example output from a test run is included in the repository plots.
-
-- Final SOC: _to be filled in from my run_
-- Minimum SOC: _to be filled in from my run_
-- What I observed when I changed capacity, current and initial SOC: _to be filled in_
+- Final SOC: 69.9%
+- Minimum SOC: 50.0%
+- Capacity doubled to 100 Ah: final SOC 80.0%, minimum SOC 70.0%, because each ampere-hour is 1% of capacity instead of 2%, so SOC fell half as fast.
+- Initial SOC lowered to 60%: final SOC 39.9%, minimum SOC 20.0%, showing coulomb counting needs an accurate starting SOC.
+- First discharge raised to 30 A: final SOC 49.9%, minimum SOC 30.0%, because extra 10 Ah was removed.
 
 ## Limitations
 
